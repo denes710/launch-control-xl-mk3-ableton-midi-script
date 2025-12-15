@@ -1,0 +1,3 @@
+[submodule "pylingual"]
+	path = pylingual
+	url = https://github.com/denes710/pylingual
